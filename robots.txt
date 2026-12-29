@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wandrillefm.github.io/partance/sitemap.xml
+Sitemap: https://partance.pages.dev/sitemap.xml
